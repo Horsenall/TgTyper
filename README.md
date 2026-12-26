@@ -1,0 +1,2 @@
+# TgTyper
+AutoTyper for Telegram 
